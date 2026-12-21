@@ -1,7 +1,7 @@
 services:
   - type: web
     name: twiggy-genie-api
-    env: python
+    runtime: python
     plan: free
     rootDir: .
     buildCommand: pip install -r backend/requirements.txt
